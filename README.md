@@ -7,3 +7,5 @@ but i still forget the commands of this and i need to memorize them by writing o
 tommarrow on 15th november i am gonna watch git and github by harry and write each command on paper or pages.
 
 Hi there i am vikash which is going to be a developer in some days 
+currently i am learning html if possible i will finish it in some days 
+and i have to focus on coding insteed of this youtuve and manwa and other things
