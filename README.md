@@ -5,3 +5,5 @@ hi there this is my github respository and i am gonna make it best.
 hi there today is 14 november and i complete git and git hub video by apna college 
 but i still forget the commands of this and i need to memorize them by writing on a piece of paper.
 tommarrow on 15th november i am gonna watch git and github by harry and write each command on paper or pages.
+
+Hi there i am vikash which is going to be a developer in some days 
